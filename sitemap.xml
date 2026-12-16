@@ -1,14 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://ellahskincare.github.io/skin-guide.html</loc></url>
-<url><loc>https://ellahskincare.github.io/ingredients.html</loc></url>
-<url><loc>https://ellahskincare.github.io/routines.html</loc></url>
-<url><loc>https://ellahskincare.github.io/brands.html</loc></url>
-<url><loc>https://ellahskincare.github.io/cosrx.html</loc></url>
-<url><loc>https://ellahskincare.github.io/anua.html</loc></url>
-<url><loc>https://ellahskincare.github.io/medicube.html</loc></url>
-<url><loc>https://ellahskincare.github.io/skin1004.html</loc></url>
-<url><loc>https://ellahskincare.github.io/journal.html</loc></url>
-<url><loc>https://ellahskincare.github.io/quiz.html</loc></url>
-<url><loc>https://ellahskincare.github.io/</loc></url>
+  <url>
+    <loc>https://ellahskincare.github.io/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ellahskincare.github.io/brands.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ellahskincare.github.io/anua.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ellahskincare.github.io/cosrx.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ellahskincare.github.io/medicube.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ellahskincare.github.io/skin1004.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ellahskincare.github.io/skin-guide.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ellahskincare.github.io/ingredients.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ellahskincare.github.io/routines.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ellahskincare.github.io/journal.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ellahskincare.github.io/quiz.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
 </urlset>
