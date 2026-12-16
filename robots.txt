@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ellahskincare.github.io/sitemap.xml
