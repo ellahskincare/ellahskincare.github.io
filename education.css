@@ -40,3 +40,33 @@ main[data-page=home] #ellah-intro-film,main[data-page=home] #ellah-intro-film+bu
 
 /* Education layout uses the original Ellah palette and typography. */
 .education-page{max-width:1240px;margin:auto}.education-page section{padding:36px 5%}.education-page h1{font-size:clamp(2.6rem,5.8vw,4.8rem);margin:10px 0 18px}.education-page h2{font-size:clamp(1.7rem,3vw,2.7rem);margin:20px 0 14px}.education-page h3{font-size:1.45rem}.education-page p{max-width:80ch}.education-page .intro{padding-top:54px;padding-bottom:20px}.education-page .tile{min-width:0;padding:20px;gap:6px}.education-page .tile p{margin:4px 0 12px}.education-page .tile a:last-child{margin-top:auto}.education-page .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr))}.education-page .guide-image{width:100%;height:230px;object-fit:contain;border-radius:12px;background:#f0e3d9;display:block;margin:0 0 12px}.education-page .education-photo{max-width:420px;width:100%;max-height:530px;object-fit:contain;border-radius:16px}.education-page .two-column{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:24px}.education-page .comparison-scroll{overflow:auto}.education-page table{width:100%;border-collapse:collapse;min-width:560px;background:#fffaf5;text-align:left}.education-page th,.education-page td{padding:12px 14px;vertical-align:top;border-bottom:1px solid #ddcfc1}.education-page th{background:#eee0d3}.education-page .source-list{font-size:.88rem;color:#6d5d50;overflow-wrap:anywhere}.education-page .source-list a{color:#805b37}.education-page .notice{padding:18px 22px;background:#eee0d3;border-radius:16px;margin-top:22px}.education-page .eyebrow{display:inline-block}.education-page .quiz-result:empty{display:none}.education-page .quiz-result{margin-top:20px}.education-page .brand-art{height:180px;object-fit:contain;background:#fffaf5}.education-page .tile .btn{white-space:normal}.education-page .nav-links{display:flex;gap:10px;flex-wrap:wrap}.education-page .intro p{font-size:1.08rem}.education-page .tile .muted{font-size:.85rem}.education-home .home-category-photo{object-fit:cover}.education-home .home-categories a:first-child .home-category-photo{object-position:center 40%}.education-home .home-categories .natural-photo{object-fit:contain;background:#f0e3d9}.education-articles{padding-top:20px}.education-articles .tile img{width:100%;height:210px;object-fit:contain;background:#eee0d3;border-radius:12px}.education-articles .tile a{margin-top:auto}header nav a[aria-current=page]{text-decoration:underline;text-underline-offset:5px}.education-page .quiz-form{max-width:700px;margin:0}.education-page .quiz-form label{font-weight:600}.education-page .quiz-form select{margin-top:5px;font-weight:400}.education-page .quiz-form button{margin-top:12px}.education-page .quiz-result h2{margin-top:0}@media(max-width:700px){.education-page .two-column{grid-template-columns:1fr}.education-page section{padding:28px 5%}.education-page .guide-image{height:190px}.education-articles .tile img{height:180px}}
+/* Expanded skincare brand guides */
+.education-page .brand-hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(180px,.65fr);align-items:center;gap:clamp(20px,5vw,68px);padding-top:35px;padding-bottom:30px}
+.education-page .brand-hero h1{margin:6px 0 14px}
+.education-page .brand-hero img{width:100%;max-width:320px;aspect-ratio:1;object-fit:contain;justify-self:center;display:block;border-radius:50%}
+.education-page .brand-hero .brand-cover-note{font-size:.78rem;text-align:center;color:#75655a;margin:6px 0 0}
+.education-page .brand-hero figure{margin:0;text-align:center}
+.education-page .brand-jump{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.education-page .brand-catalog{padding-top:10px}
+.education-page .brand-filter{display:grid;grid-template-columns:minmax(0,2fr) minmax(155px,1fr);gap:12px;align-items:end;margin:16px 0 6px;padding:14px 18px;background:#f0e3d9;border-radius:16px}
+.education-page .brand-filter label{margin:0;font-size:.88rem;font-weight:600}
+.education-page .brand-filter input,.education-page .brand-filter select{margin-top:5px;font-weight:400;background:#fffaf5}
+.education-page .product-count{color:#6d5d50;font-size:.9rem;margin:8px 0 18px}
+.education-page .product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.education-page .product-card{display:flex;flex-direction:column;align-items:stretch;min-width:0;padding:22px;background:#fffaf5;border:1px solid #ddcfc1;border-radius:16px}
+.education-page .product-card[hidden]{display:none!important}
+.education-page .product-card .product-type{color:#805b37;font-size:.75rem;font-weight:650;text-transform:uppercase;letter-spacing:.12em;margin:0 0 8px}
+.education-page .product-card h3{font-size:clamp(1.26rem,2vw,1.6rem);margin:0 0 14px;line-height:1.2}
+.education-page .product-card dl{margin:0 0 14px}
+.education-page .product-card dt{font-size:.82rem;font-weight:650;color:#805b37;margin-top:10px}
+.education-page .product-card dd{font-size:.95rem;margin:1px 0 0;line-height:1.55;overflow-wrap:break-word}
+.education-page .product-card .product-source{font-size:.85rem;text-decoration:underline;text-underline-offset:3px;color:#805b37;margin-top:auto}
+.education-page .brand-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px}
+.education-page .brand-photos figure{margin:0;background:#fffaf5;border:1px solid #ddcfc1;padding:10px;border-radius:14px}
+.education-page .brand-photos img{height:230px;width:100%;object-fit:contain;background:#f0e3d9;border-radius:9px;display:block}
+.education-page .brand-photos figcaption{font-size:.85rem;color:#6d5d50;padding:9px 2px 2px}
+.education-page .guide-image.brand-art{height:220px;object-fit:contain;background:#fffaf5}
+.education-page .brand-routine{padding:22px;border:1px solid #ddcfc1;background:#f0e3d9;border-radius:18px}
+.education-page .brand-routine h2{margin-top:0}
+.education-page .brand-routine li{margin:9px 0}
+@media(max-width:700px){.education-page .brand-hero{grid-template-columns:1fr;text-align:left}.education-page .brand-hero figure{grid-row:1;justify-self:start;width:190px}.education-page .product-grid{grid-template-columns:1fr}.education-page .brand-filter{grid-template-columns:1fr}.education-page .product-card{padding:17px}.education-page .brand-photos img{height:185px}.education-page .brand-hero h1{font-size:clamp(2.5rem,8vw,3.4rem)}}
