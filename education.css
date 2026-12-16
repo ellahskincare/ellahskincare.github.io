@@ -35,7 +35,7 @@ main[data-page=home] #ellah-intro-film,main[data-page=home] #ellah-intro-film+bu
 .ellah-footer .footer-policy-links a{font-size:inherit;color:inherit;text-decoration:underline;text-underline-offset:2px}.ellah-footer .footer-policy-links{line-height:1.25}
 .home-discover{background:linear-gradient(135deg,#fffaf6,#f3e4dd)!important}
 .ellah-footer .footer-grid>div:first-child{display:flex;align-items:center;flex-wrap:wrap;gap:6px 16px}.ellah-footer .footer-social{margin:0}.ellah-footer .footer-grid{justify-content:flex-start}
-.ellah-footer a[data-staff-login],.ellah-footer a[href="https://squareup.com/dashboard"]{display:none!important}
+
 .ellah-shop{max-width:1200px;margin:auto}.ellah-shop .shop-intro{background:linear-gradient(120deg,#fff8f4,#f4dedb);border:1px solid #ead2c9;border-radius:20px;padding:clamp(22px,5vw,54px);margin:20px 0 32px}.ellah-shop .grid{margin-bottom:32px}.ellah-shop .tile{background:#fffaf7}.ellah-shop .tile .btn{font-size:.85rem}.ellah-shop h2{margin-top:24px}
 
 /* Education layout uses the original Ellah palette and typography. */
